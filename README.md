@@ -29,7 +29,7 @@ cd ~/domoticz/plugins/GardenaSmart/gateway
 ssh root@<ip-address>
 
 Futher on your Gateway:
-root@GARDENA-XXXXXX:~# scp pi@<ip-address of your domoticz server>:/home/pi/domoticz/plugins/GardenaSmart/gateway.cfg .
+root@GARDENA-XXXXXX:~\# scp pi@<ip-address of your domoticz server>:/home/pi/domoticz/plugins/GardenaSmart/gateway.cfg .
 root@GARDENA-XXXXXX:~# scp pi@<ip-address of your domoticz server>:/home/pi/domoticz/plugins/GardenaSmart/gateway.py .
 root@GARDENA-XXXXXX:~# scp pi@<ip-address of your domoticz server>:/home/pi/domoticz/plugins/GardenaSmart/gardenasmart.service .
 root@GARDENA-XXXXXX:~# opkg update
