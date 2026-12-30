@@ -24,12 +24,13 @@ pip3 install -r requirements.txt
 sudo /etc/init.d/domoticz.sh restart
 
 Installation on Gardena Gateway:
-cd ~/domoticz/plugins/GardenaSmart/gateway
+```cd ~/domoticz/plugins/GardenaSmart/gateway
 ./enable_ssh_on_gateway.sh <ip-address> <ID>  # ID are the first 8 characters of your 36 characters of your Gateway ID, which is on the back of the gateway
 ssh root@<ip-address>
+````
 
 Futher on your Gateway:
-root@GARDENA-XXXXXX:~\# scp pi@<ip-address of your domoticz server>:/home/pi/domoticz/plugins/GardenaSmart/gateway.cfg .
+```root@GARDENA-XXXXXX:~# scp pi@<ip-address of your domoticz server>:/home/pi/domoticz/plugins/GardenaSmart/gateway.cfg .
 root@GARDENA-XXXXXX:~# scp pi@<ip-address of your domoticz server>:/home/pi/domoticz/plugins/GardenaSmart/gateway.py .
 root@GARDENA-XXXXXX:~# scp pi@<ip-address of your domoticz server>:/home/pi/domoticz/plugins/GardenaSmart/gardenasmart.service .
 root@GARDENA-XXXXXX:~# opkg update
@@ -40,6 +41,7 @@ root@GARDENA-XXXXXX:~# systemctl --system daemon-reload
 root@GARDENA-XXXXXX:~# systemctl enable gardenasmart
 root@GARDENA-XXXXXX:~# systemctl start gardenasmart
 root@GARDENA-XXXXXX:~# exit
+```
 
 Add the plugin to Domoticz via Settings > Hardware. Enter the IP address and port number of your MQTT server.
 
